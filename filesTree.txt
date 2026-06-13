@@ -1,0 +1,144 @@
+Folder PATH listing for volume BOSALAN
+Volume serial number is 38E1-67E7
+D:.
+³   .gitignore
+³   appsettings.Development.json
+³   appsettings.json
+³   filesTree.txt
+³   KDVCalculator.csproj
+³   KDVCalculator.http
+³   LICENSE
+³   Program.cs
+³   README.md
+³   
+ÃÄÄÄbin
+³   ÀÄÄÄDebug
+³       ÀÄÄÄnet8.0
+³           ³   appsettings.Development.json
+³           ³   appsettings.json
+³           ³   KDVCalculator.deps.json
+³           ³   KDVCalculator.dll
+³           ³   KDVCalculator.exe
+³           ³   KDVCalculator.pdb
+³           ³   KDVCalculator.runtimeconfig.json
+³           ³   Microsoft.AspNetCore.OpenApi.dll
+³           ³   Microsoft.OpenApi.dll
+³           ³   QuestPDF.dll
+³           ³   Swashbuckle.AspNetCore.Swagger.dll
+³           ³   Swashbuckle.AspNetCore.SwaggerGen.dll
+³           ³   Swashbuckle.AspNetCore.SwaggerUI.dll
+³           ³   
+³           ÃÄÄÄLatoFont
+³           ³       Lato-Black.ttf
+³           ³       Lato-BlackItalic.ttf
+³           ³       Lato-Bold.ttf
+³           ³       Lato-BoldItalic.ttf
+³           ³       Lato-ExtraBold.ttf
+³           ³       Lato-ExtraBoldItalic.ttf
+³           ³       Lato-ExtraLight.ttf
+³           ³       Lato-ExtraLightItalic.ttf
+³           ³       Lato-Italic.ttf
+³           ³       Lato-Light.ttf
+³           ³       Lato-LightItalic.ttf
+³           ³       Lato-Medium.ttf
+³           ³       Lato-MediumItalic.ttf
+³           ³       Lato-Regular.ttf
+³           ³       Lato-SemiBold.ttf
+³           ³       Lato-SemiBoldItalic.ttf
+³           ³       Lato-Thin.ttf
+³           ³       Lato-ThinItalic.ttf
+³           ³       OFL.txt
+³           ³       
+³           ÀÄÄÄruntimes
+³               ÃÄÄÄlinux-arm64
+³               ³   ÀÄÄÄnative
+³               ³           libqpdf.so
+³               ³           libQuestPdfSkia.so
+³               ³           
+³               ÃÄÄÄlinux-musl-x64
+³               ³   ÀÄÄÄnative
+³               ³           libqpdf.so
+³               ³           libQuestPdfSkia.so
+³               ³           
+³               ÃÄÄÄlinux-x64
+³               ³   ÀÄÄÄnative
+³               ³           libqpdf.so
+³               ³           libQuestPdfSkia.so
+³               ³           
+³               ÃÄÄÄosx-arm64
+³               ³   ÀÄÄÄnative
+³               ³           libqpdf.dylib
+³               ³           libQuestPdfSkia.dylib
+³               ³           
+³               ÃÄÄÄosx-x64
+³               ³   ÀÄÄÄnative
+³               ³           libqpdf.dylib
+³               ³           libQuestPdfSkia.dylib
+³               ³           
+³               ÃÄÄÄwin-x64
+³               ³   ÀÄÄÄnative
+³               ³           libgcc_s_seh-1.dll
+³               ³           libstdc++-6.dll
+³               ³           libwinpthread-1.dll
+³               ³           qpdf.dll
+³               ³           QuestPdfSkia.dll
+³               ³           
+³               ÀÄÄÄwin-x86
+³                   ÀÄÄÄnative
+³                           libgcc_s_dw2-1.dll
+³                           libstdc++-6.dll
+³                           libwinpthread-1.dll
+³                           qpdf.dll
+³                           QuestPdfSkia.dll
+³                           
+ÃÄÄÄControllers
+³       KdvController.cs
+³       
+ÃÄÄÄModels
+³       KdvModels.cs
+³       
+ÃÄÄÄobj
+³   ³   KDVCalculator.csproj.nuget.dgspec.json
+³   ³   KDVCalculator.csproj.nuget.g.props
+³   ³   KDVCalculator.csproj.nuget.g.targets
+³   ³   project.assets.json
+³   ³   project.nuget.cache
+³   ³   
+³   ÀÄÄÄDebug
+³       ÀÄÄÄnet8.0
+³           ³   .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+³           ³   apphost.exe
+³           ³   KDVCalcu.FE0A8AE9.Up2Date
+³           ³   KDVCalculator.AssemblyInfo.cs
+³           ³   KDVCalculator.AssemblyInfoInputs.cache
+³           ³   KDVCalculator.assets.cache
+³           ³   KDVCalculator.csproj.AssemblyReference.cache
+³           ³   KDVCalculator.csproj.CoreCompileInputs.cache
+³           ³   KDVCalculator.csproj.FileListAbsolute.txt
+³           ³   KDVCalculator.dll
+³           ³   KDVCalculator.GeneratedMSBuildEditorConfig.editorconfig
+³           ³   KDVCalculator.genruntimeconfig.cache
+³           ³   KDVCalculator.GlobalUsings.g.cs
+³           ³   KDVCalculator.MvcApplicationPartsAssemblyInfo.cache
+³           ³   KDVCalculator.MvcApplicationPartsAssemblyInfo.cs
+³           ³   KDVCalculator.pdb
+³           ³   staticwebassets.build.json
+³           ³   
+³           ÃÄÄÄref
+³           ³       KDVCalculator.dll
+³           ³       
+³           ÃÄÄÄrefint
+³           ³       KDVCalculator.dll
+³           ³       
+³           ÀÄÄÄstaticwebassets
+³                   msbuild.build.KDVCalculator.props
+³                   msbuild.buildMultiTargeting.KDVCalculator.props
+³                   msbuild.buildTransitive.KDVCalculator.props
+³                   
+ÃÄÄÄProperties
+³       launchSettings.json
+³       
+ÀÄÄÄServices
+        KdvCalculatorService.cs
+        PdfExportService.cs
+        
